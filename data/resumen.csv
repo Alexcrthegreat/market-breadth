@@ -1,0 +1,8 @@
+Indicador,Alcistas,% Alcistas,Bajistas,% Bajistas,Mixtos,% Mixtos,Sin datos,% Sin datos,Cobertura %,Saldo neto
+MM50 diaria,1,7.14,12,85.71,0,0.0,1,7.14,92.86,-78.57
+MM200 diaria,2,14.29,11,78.57,0,0.0,1,7.14,92.86,-64.29
+Ambas diarias,1,7.14,11,78.57,1,7.14,1,7.14,92.86,-71.43
+MM50 semanal,2,14.29,11,78.57,0,0.0,1,7.14,92.86,-64.29
+MM200 semanal,12,85.71,1,7.14,0,0.0,1,7.14,92.86,78.57
+Ambas semanales,2,14.29,1,7.14,10,71.43,1,7.14,92.86,7.14
+Las cuatro medias,1,7.14,1,7.14,11,78.57,1,7.14,92.86,0.0
