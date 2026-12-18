@@ -26,8 +26,7 @@ MERCADOS = {
     "Dow Jones": "^DJI",
     "Nasdaq 100": "^NDX",
     "S&P 500": "^GSPC",
-    "Oro": "GC=F",
-    "VIX": "^VIX"
+    "Oro": "GC=F"
 }
 
 TOTAL = len(MERCADOS)
@@ -297,7 +296,7 @@ for nombre, ticker in MERCADOS.items():
                 semanal.rolling(200).mean().iloc[-1]
         }
 
-        inverso = nombre == "VIX"
+        inverso = False
 
         fila = {
             "Mercado": nombre,
@@ -509,10 +508,10 @@ if historicos:
         })
 
         # Permitir cobertura parcial.
-        # Minimo 12 de los 14 indicadores.
+        # Minimo 11 de los 13 indicadores.
 
         agregado = agregado.loc[
-            cobertura >= 12
+            cobertura >= 11
         ]
 
         agregado = agregado.loc[inicio:]
@@ -634,7 +633,6 @@ salida = {
         "temporalidades": [
             "diaria", "semanal"
         ],
-        "VIX": "inverso",
         "Oro": "normal",
         "ponderacion": "equiponderada",
         "semana_en_curso": True
