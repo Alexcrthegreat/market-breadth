@@ -1,13 +1,12 @@
 {
-  "actualizacion_utc": "2026-12-18T19:40:50.583923+00:00",
-  "total_indicadores": 14,
+  "actualizacion_utc": "2026-12-19T08:17:42.007002+00:00",
+  "total_indicadores": 16,
   "criterios": {
     "medias": "SMA 50 y 200",
     "temporalidades": [
       "diaria",
       "semanal"
     ],
-    "VIX": "inverso",
     "Oro": "normal",
     "ponderacion": "equiponderada",
     "semana_en_curso": true
@@ -19,7 +18,7 @@
       "Fuente": "Yahoo Finance",
       "Fecha": "2026-12-18",
       "Cotizacion": 6120.59,
-      "Antiguedad dias": 0.0,
+      "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
       "MM50 semanal": "ALCISTA",
@@ -34,7 +33,7 @@
       "Fuente": "Yahoo Finance",
       "Fecha": "2026-12-18",
       "Cotizacion": 25464.88,
-      "Antiguedad dias": 0.0,
+      "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "ALCISTA",
       "MM50 semanal": "ALCISTA",
@@ -48,8 +47,8 @@
       "Ticker": "^BVSP",
       "Fuente": "Yahoo Finance",
       "Fecha": "2026-12-18",
-      "Cotizacion": 164855.61,
-      "Antiguedad dias": 0.0,
+      "Cotizacion": 165061.0,
+      "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
       "MM50 semanal": "BAJISTA",
@@ -77,8 +76,8 @@
       "Mercado": "Sensex - India",
       "Ticker": "^BSESN",
       "Fuente": "Yahoo Finance",
-      "Fecha": "2026-12-17",
-      "Cotizacion": 83586.55,
+      "Fecha": "2026-12-18",
+      "Cotizacion": 83654.4,
       "Antiguedad dias": 1.0,
       "MM50 diaria": "ALCISTA",
       "MM200 diaria": "ALCISTA",
@@ -92,8 +91,8 @@
       "Mercado": "Singapur",
       "Ticker": "^STI",
       "Fuente": "Yahoo Finance",
-      "Fecha": "2026-12-17",
-      "Cotizacion": 4687.85,
+      "Fecha": "2026-12-18",
+      "Cotizacion": 4705.43,
       "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
@@ -107,8 +106,8 @@
       "Mercado": "KOSPI - Corea",
       "Ticker": "^KS11",
       "Fuente": "Yahoo Finance",
-      "Fecha": "2026-12-17",
-      "Cotizacion": 5153.66,
+      "Fecha": "2026-12-18",
+      "Cotizacion": 5150.48,
       "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
@@ -122,8 +121,8 @@
       "Mercado": "Nikkei 225",
       "Ticker": "^N225",
       "Fuente": "Yahoo Finance",
-      "Fecha": "2026-12-17",
-      "Cotizacion": 59765.96,
+      "Fecha": "2026-12-18",
+      "Cotizacion": 60482.35,
       "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
@@ -137,8 +136,8 @@
       "Mercado": "Shanghai Composite",
       "Ticker": "000001.SS",
       "Fuente": "Yahoo Finance",
-      "Fecha": "2026-12-17",
-      "Cotizacion": 3616.04,
+      "Fecha": "2026-12-18",
+      "Cotizacion": 3619.74,
       "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
@@ -153,8 +152,8 @@
       "Ticker": "^DJI",
       "Fuente": "Yahoo Finance",
       "Fecha": "2026-12-18",
-      "Cotizacion": 49648.92,
-      "Antiguedad dias": 0.0,
+      "Cotizacion": 49574.63,
+      "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
       "MM50 semanal": "BAJISTA",
@@ -168,8 +167,8 @@
       "Ticker": "^NDX",
       "Fuente": "Yahoo Finance",
       "Fecha": "2026-12-18",
-      "Cotizacion": 27773.01,
-      "Antiguedad dias": 0.0,
+      "Cotizacion": 27826.76,
+      "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
       "MM50 semanal": "ALCISTA",
@@ -183,8 +182,53 @@
       "Ticker": "^GSPC",
       "Fuente": "Yahoo Finance",
       "Fecha": "2026-12-18",
-      "Cotizacion": 7296.78,
-      "Antiguedad dias": 0.0,
+      "Cotizacion": 7301.33,
+      "Antiguedad dias": 1.0,
+      "MM50 diaria": "BAJISTA",
+      "MM200 diaria": "BAJISTA",
+      "MM50 semanal": "ALCISTA",
+      "MM200 semanal": "ALCISTA",
+      "Ambas diarias": "BAJISTA",
+      "Ambas semanales": "ALCISTA",
+      "Las cuatro medias": "MIXTO"
+    },
+    {
+      "Mercado": "Hang Seng - Hong Kong",
+      "Ticker": "^HSI",
+      "Fuente": "Yahoo Finance",
+      "Fecha": "2026-12-18",
+      "Cotizacion": 22006.64,
+      "Antiguedad dias": 1.0,
+      "MM50 diaria": "BAJISTA",
+      "MM200 diaria": "BAJISTA",
+      "MM50 semanal": "BAJISTA",
+      "MM200 semanal": "ALCISTA",
+      "Ambas diarias": "BAJISTA",
+      "Ambas semanales": "MIXTO",
+      "Las cuatro medias": "MIXTO"
+    },
+    {
+      "Mercado": "S&P/ASX 200 - Australia",
+      "Ticker": "^AXJO",
+      "Fuente": "Yahoo Finance",
+      "Fecha": "2026-12-18",
+      "Cotizacion": 8788.3,
+      "Antiguedad dias": 1.0,
+      "MM50 diaria": "BAJISTA",
+      "MM200 diaria": "BAJISTA",
+      "MM50 semanal": "BAJISTA",
+      "MM200 semanal": "ALCISTA",
+      "Ambas diarias": "BAJISTA",
+      "Ambas semanales": "MIXTO",
+      "Las cuatro medias": "MIXTO"
+    },
+    {
+      "Mercado": "S&P/TSX Composite - Canada",
+      "Ticker": "^GSPTSE",
+      "Fuente": "Yahoo Finance",
+      "Fecha": "2026-12-18",
+      "Cotizacion": 34779.3,
+      "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
       "MM50 semanal": "ALCISTA",
@@ -198,8 +242,8 @@
       "Ticker": "GC=F",
       "Fuente": "Yahoo Finance",
       "Fecha": "2026-12-18",
-      "Cotizacion": 3669.2,
-      "Antiguedad dias": 0.0,
+      "Cotizacion": 3677.9,
+      "Antiguedad dias": 1.0,
       "MM50 diaria": "BAJISTA",
       "MM200 diaria": "BAJISTA",
       "MM50 semanal": "BAJISTA",
@@ -207,114 +251,99 @@
       "Ambas diarias": "BAJISTA",
       "Ambas semanales": "MIXTO",
       "Las cuatro medias": "MIXTO"
-    },
-    {
-      "Mercado": "VIX",
-      "Ticker": "^VIX",
-      "Fuente": "Yahoo Finance",
-      "Fecha": "2026-12-18",
-      "Cotizacion": 17.77,
-      "Antiguedad dias": 0.0,
-      "MM50 diaria": "ALCISTA",
-      "MM200 diaria": "ALCISTA",
-      "MM50 semanal": "ALCISTA",
-      "MM200 semanal": "BAJISTA",
-      "Ambas diarias": "ALCISTA",
-      "Ambas semanales": "MIXTO",
-      "Las cuatro medias": "MIXTO"
     }
   ],
   "resumen": [
     {
       "Indicador": "MM50 diaria",
-      "Alcistas": 2,
-      "% Alcistas": 14.29,
-      "Bajistas": 11,
-      "% Bajistas": 78.57,
+      "Alcistas": 1,
+      "% Alcistas": 6.25,
+      "Bajistas": 14,
+      "% Bajistas": 87.5,
       "Mixtos": 0,
       "% Mixtos": 0.0,
       "Sin datos": 1,
-      "% Sin datos": 7.14,
-      "Cobertura %": 92.86,
-      "Saldo neto": -64.29
+      "% Sin datos": 6.25,
+      "Cobertura %": 93.75,
+      "Saldo neto": -81.25
     },
     {
       "Indicador": "MM200 diaria",
-      "Alcistas": 3,
-      "% Alcistas": 21.43,
-      "Bajistas": 10,
-      "% Bajistas": 71.43,
+      "Alcistas": 2,
+      "% Alcistas": 12.5,
+      "Bajistas": 13,
+      "% Bajistas": 81.25,
       "Mixtos": 0,
       "% Mixtos": 0.0,
       "Sin datos": 1,
-      "% Sin datos": 7.14,
-      "Cobertura %": 92.86,
-      "Saldo neto": -50.0
+      "% Sin datos": 6.25,
+      "Cobertura %": 93.75,
+      "Saldo neto": -68.75
     },
     {
       "Indicador": "Ambas diarias",
-      "Alcistas": 2,
-      "% Alcistas": 14.29,
-      "Bajistas": 10,
-      "% Bajistas": 71.43,
+      "Alcistas": 1,
+      "% Alcistas": 6.25,
+      "Bajistas": 13,
+      "% Bajistas": 81.25,
       "Mixtos": 1,
-      "% Mixtos": 7.14,
+      "% Mixtos": 6.25,
       "Sin datos": 1,
-      "% Sin datos": 7.14,
-      "Cobertura %": 92.86,
-      "Saldo neto": -57.14
+      "% Sin datos": 6.25,
+      "Cobertura %": 93.75,
+      "Saldo neto": -75.0
     },
     {
       "Indicador": "MM50 semanal",
       "Alcistas": 6,
-      "% Alcistas": 42.86,
-      "Bajistas": 7,
-      "% Bajistas": 50.0,
+      "% Alcistas": 37.5,
+      "Bajistas": 9,
+      "% Bajistas": 56.25,
       "Mixtos": 0,
       "% Mixtos": 0.0,
       "Sin datos": 1,
-      "% Sin datos": 7.14,
-      "Cobertura %": 92.86,
-      "Saldo neto": -7.14
+      "% Sin datos": 6.25,
+      "Cobertura %": 93.75,
+      "Saldo neto": -18.75
     },
     {
       "Indicador": "MM200 semanal",
-      "Alcistas": 12,
-      "% Alcistas": 85.71,
-      "Bajistas": 1,
-      "% Bajistas": 7.14,
+      "Alcistas": 15,
+      "% Alcistas": 93.75,
+      "Bajistas": 0,
+      "% Bajistas": 0.0,
       "Mixtos": 0,
       "% Mixtos": 0.0,
       "Sin datos": 1,
-      "% Sin datos": 7.14,
-      "Cobertura %": 92.86,
-      "Saldo neto": 78.57
+      "% Sin datos": 6.25,
+      "Cobertura %": 93.75,
+      "Saldo neto": 93.75
     },
     {
       "Indicador": "Ambas semanales",
-      "Alcistas": 5,
-      "% Alcistas": 35.71,
+      "Alcistas": 6,
+      "% Alcistas": 37.5,
       "Bajistas": 0,
       "% Bajistas": 0.0,
-      "Mixtos": 8,
-      "% Mixtos": 57.14,
+      "Mixtos": 9,
+      "% Mixtos": 56.25,
       "Sin datos": 1,
-      "% Sin datos": 7.14,
-      "Cobertura %": 92.86,
-      "Saldo neto": 35.71
+      "% Sin datos": 6.25,
+      "Cobertura %": 93.75,
+      "Saldo neto": 37.5
     },
     {
       "Indicador": "Las cuatro medias",
       "Alcistas": 1,
-      "% Alcistas": 7.14,
+      "% Alcistas": 6.25,
       "Bajistas": 0,
       "% Bajistas": 0.0,
-      "Mixtos": 12,
-      "% Mixtos": 85.71,
+      "Mixtos": 14,
+      "% Mixtos": 87.5,
       "Sin datos": 1,
-      "% Sin datos": 7.14,
-      "Cobertura %": 92.86,
-      "Saldo neto": 7.14
+      "% Sin datos": 6.25,
+      "Cobertura %": 93.75,
+      "Saldo neto": 6.25
     }
   ],
   "detalle_medias": [
@@ -385,455 +414,519 @@
     {
       "Mercado": "Bovespa",
       "Media": "MM50 diaria",
-      "Cotizacion": 164855.609375,
-      "Valor media": 178059.1121875,
-      "Distancia %": -7.4152356767,
+      "Cotizacion": 165061.0,
+      "Valor media": 178063.22,
+      "Distancia %": -7.3020245281,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Bovespa",
       "Media": "MM200 diaria",
-      "Cotizacion": 164855.609375,
-      "Valor media": 179300.533046875,
-      "Distancia %": -8.0562636521,
+      "Cotizacion": 165061.0,
+      "Valor media": 179301.56,
+      "Distancia %": -7.9422398779,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Bovespa",
       "Media": "MM50 semanal",
-      "Cotizacion": 164855.609375,
-      "Valor media": 179468.7321875,
-      "Distancia %": -8.1424338571,
+      "Cotizacion": 165061.0,
+      "Valor media": 179472.84,
+      "Distancia %": -8.0300952501,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Bovespa",
       "Media": "MM200 semanal",
-      "Cotizacion": 164855.609375,
-      "Valor media": 140698.713046875,
-      "Distancia %": 17.1692375893,
+      "Cotizacion": 165061.0,
+      "Valor media": 140699.74,
+      "Distancia %": 17.3143603535,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Sensex - India",
       "Media": "MM50 diaria",
-      "Cotizacion": 83586.546875,
-      "Valor media": 79245.49984375,
-      "Distancia %": 5.477972932,
+      "Cotizacion": 83654.3984375,
+      "Valor media": 79457.2315625,
+      "Distancia %": 5.2822968941,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Sensex - India",
       "Media": "MM200 diaria",
-      "Cotizacion": 83586.546875,
-      "Valor media": 77151.870703125,
-      "Distancia %": 8.3402723916,
+      "Cotizacion": 83654.3984375,
+      "Valor media": 77159.0130859375,
+      "Distancia %": 8.4181809639,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Sensex - India",
       "Media": "MM50 semanal",
-      "Cotizacion": 83586.546875,
-      "Valor media": 77984.77421875,
-      "Distancia %": 7.1831619856,
+      "Cotizacion": 83654.3984375,
+      "Valor media": 77986.13125,
+      "Distancia %": 7.2683015514,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Sensex - India",
       "Media": "MM200 semanal",
-      "Cotizacion": 83586.546875,
-      "Valor media": 75405.3794921875,
-      "Distancia %": 10.8495805444,
+      "Cotizacion": 83654.3984375,
+      "Valor media": 75405.71875,
+      "Distancia %": 10.9390638061,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Singapur",
       "Media": "MM50 diaria",
-      "Cotizacion": 4687.8500976562,
-      "Valor media": 5160.8782324219,
-      "Distancia %": -9.1656519194,
+      "Cotizacion": 4705.4301757812,
+      "Valor media": 5146.7276367187,
+      "Distancia %": -8.5743309552,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Singapur",
       "Media": "MM200 diaria",
-      "Cotizacion": 4687.8500976562,
-      "Valor media": 5256.7759521484,
-      "Distancia %": -10.8227145245,
+      "Cotizacion": 4705.4301757812,
+      "Valor media": 5256.0703027344,
+      "Distancia %": -10.4762702026,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Singapur",
       "Media": "MM50 semanal",
-      "Cotizacion": 4687.8500976562,
-      "Valor media": 5186.0464160156,
-      "Distancia %": -9.606476271,
+      "Cotizacion": 4705.4301757812,
+      "Valor media": 5186.3980175781,
+      "Distancia %": -9.2736392419,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Singapur",
       "Media": "MM200 semanal",
-      "Cotizacion": 4687.8500976562,
-      "Valor media": 3992.9963049316,
-      "Distancia %": 17.401814068,
+      "Cotizacion": 4705.4301757812,
+      "Valor media": 3993.0842053223,
+      "Distancia %": 17.8394928289,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "KOSPI - Corea",
       "Media": "MM50 diaria",
-      "Cotizacion": 5153.66015625,
-      "Valor media": 5389.36859375,
-      "Distancia %": -4.3735816803,
+      "Cotizacion": 5150.4799804688,
+      "Valor media": 5359.8595898437,
+      "Distancia %": -3.9064383286,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "KOSPI - Corea",
       "Media": "MM200 diaria",
-      "Cotizacion": 5153.66015625,
-      "Valor media": 6496.3342236328,
-      "Distancia %": -20.6681802562,
+      "Cotizacion": 5150.4799804688,
+      "Valor media": 6490.5502734375,
+      "Distancia %": -20.6464819856,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "KOSPI - Corea",
       "Media": "MM50 semanal",
-      "Cotizacion": 5153.66015625,
-      "Valor media": 6330.0772070312,
-      "Distancia %": -18.5845608561,
+      "Cotizacion": 5150.4799804688,
+      "Valor media": 6330.0136035156,
+      "Distancia %": -18.6339824355,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "KOSPI - Corea",
       "Media": "MM200 semanal",
-      "Cotizacion": 5153.66015625,
-      "Valor media": 3658.5027087402,
-      "Distancia %": 40.8680153205,
+      "Cotizacion": 5150.4799804688,
+      "Valor media": 3658.4868078613,
+      "Distancia %": 40.7817015877,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Nikkei 225",
       "Media": "MM50 diaria",
-      "Cotizacion": 59765.9609375,
-      "Valor media": 61716.55375,
-      "Distancia %": -3.1605666454,
+      "Cotizacion": 60482.3515625,
+      "Valor media": 61512.52125,
+      "Distancia %": -1.6747316913,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Nikkei 225",
       "Media": "MM200 diaria",
-      "Cotizacion": 59765.9609375,
-      "Valor media": 62609.93453125,
-      "Distancia %": -4.5423679406,
+      "Cotizacion": 60482.3515625,
+      "Valor media": 62625.7408398437,
+      "Distancia %": -3.4225372005,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Nikkei 225",
       "Media": "MM50 semanal",
-      "Cotizacion": 59765.9609375,
-      "Valor media": 61381.77859375,
-      "Distancia %": -2.6324060548,
+      "Cotizacion": 60482.3515625,
+      "Valor media": 61396.10640625,
+      "Distancia %": -1.4882944493,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Nikkei 225",
       "Media": "MM200 semanal",
-      "Cotizacion": 59765.9609375,
-      "Valor media": 43468.3429882812,
-      "Distancia %": 37.4930738759,
+      "Cotizacion": 60482.3515625,
+      "Valor media": 43471.9249414063,
+      "Distancia %": 39.1296834544,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Shanghai Composite",
       "Media": "MM50 diaria",
-      "Cotizacion": 3616.0419921875,
-      "Valor media": 3648.8464990234,
-      "Distancia %": -0.8990377327,
+      "Cotizacion": 3619.7399902344,
+      "Valor media": 3644.9654785156,
+      "Distancia %": -0.6920638461,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Shanghai Composite",
       "Media": "MM200 diaria",
-      "Cotizacion": 3616.0419921875,
-      "Valor media": 3911.4352661133,
-      "Distancia %": -7.5520430182,
+      "Cotizacion": 3619.7399902344,
+      "Valor media": 3908.8008117676,
+      "Distancia %": -7.3951279549,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Shanghai Composite",
       "Media": "MM50 semanal",
-      "Cotizacion": 3616.0419921875,
-      "Valor media": 3927.4549560547,
-      "Distancia %": -7.9291288468,
+      "Cotizacion": 3619.7399902344,
+      "Valor media": 3927.5289160156,
+      "Distancia %": -7.8367068038,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Shanghai Composite",
       "Media": "MM200 semanal",
-      "Cotizacion": 3616.0419921875,
-      "Valor media": 3433.9635559082,
-      "Distancia %": 5.3022821388,
+      "Cotizacion": 3619.7399902344,
+      "Valor media": 3433.9820458984,
+      "Distancia %": 5.4094034812,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Dow Jones",
       "Media": "MM50 diaria",
-      "Cotizacion": 49648.921875,
-      "Valor media": 51089.983125,
-      "Distancia %": -2.8206336386,
+      "Cotizacion": 49574.62890625,
+      "Valor media": 51088.497265625,
+      "Distancia %": -2.9632274199,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Dow Jones",
       "Media": "MM200 diaria",
-      "Cotizacion": 49648.921875,
-      "Valor media": 50829.039921875,
-      "Distancia %": -2.3217397942,
+      "Cotizacion": 49574.62890625,
+      "Valor media": 50828.6684570312,
+      "Distancia %": -2.4671894599,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Dow Jones",
       "Media": "MM50 semanal",
-      "Cotizacion": 49648.921875,
-      "Valor media": 50514.701015625,
-      "Distancia %": -1.7139152033,
+      "Cotizacion": 49574.62890625,
+      "Valor media": 50513.21515625,
+      "Distancia %": -1.8581003943,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Dow Jones",
       "Media": "MM200 semanal",
-      "Cotizacion": 49648.921875,
-      "Valor media": 42565.8312402344,
-      "Distancia %": 16.6403202484,
+      "Cotizacion": 49574.62890625,
+      "Valor media": 42565.4597753906,
+      "Distancia %": 16.4668000013,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Nasdaq 100",
       "Media": "MM50 diaria",
-      "Cotizacion": 27773.013671875,
-      "Valor media": 27868.3732421875,
-      "Distancia %": -0.3421784597,
+      "Cotizacion": 27826.759765625,
+      "Valor media": 27869.4481640625,
+      "Distancia %": -0.1531727438,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Nasdaq 100",
       "Media": "MM200 diaria",
-      "Cotizacion": 27773.013671875,
-      "Valor media": 28239.6004101563,
-      "Distancia %": -1.6522427071,
+      "Cotizacion": 27826.759765625,
+      "Valor media": 28239.869140625,
+      "Distancia %": -1.4628586731,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Nasdaq 100",
       "Media": "MM50 semanal",
-      "Cotizacion": 27773.013671875,
-      "Valor media": 27662.940625,
-      "Distancia %": 0.397907975,
+      "Cotizacion": 27826.759765625,
+      "Valor media": 27664.015546875,
+      "Distancia %": 0.5882884879,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Nasdaq 100",
       "Media": "MM200 semanal",
-      "Cotizacion": 27773.013671875,
-      "Valor media": 21141.3434521484,
-      "Distancia %": 31.3682535584,
+      "Cotizacion": 27826.759765625,
+      "Valor media": 21141.6121826172,
+      "Distancia %": 31.6208032068,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "S&P 500",
       "Media": "MM50 diaria",
-      "Cotizacion": 7296.7797851562,
-      "Valor media": 7438.9315820313,
-      "Distancia %": -1.9109168475,
+      "Cotizacion": 7301.330078125,
+      "Valor media": 7439.0225878906,
+      "Distancia %": -1.8509489404,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "S&P 500",
       "Media": "MM200 diaria",
-      "Cotizacion": 7296.7797851562,
-      "Valor media": 7379.3917626953,
-      "Distancia %": -1.1194957551,
+      "Cotizacion": 7301.330078125,
+      "Valor media": 7379.4145141602,
+      "Distancia %": -1.0581386353,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "S&P 500",
       "Media": "MM50 semanal",
-      "Cotizacion": 7296.7797851562,
-      "Valor media": 7286.7570019531,
-      "Distancia %": 0.137547927,
+      "Cotizacion": 7301.330078125,
+      "Valor media": 7286.8480078125,
+      "Distancia %": 0.198742588,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "S&P 500",
       "Media": "MM200 semanal",
-      "Cotizacion": 7296.7797851562,
-      "Valor media": 5856.1248950195,
-      "Distancia %": 24.6008224886,
+      "Cotizacion": 7301.330078125,
+      "Valor media": 5856.1476464844,
+      "Distancia %": 24.6780395386,
+      "Estado": "ALCISTA"
+    },
+    {
+      "Mercado": "Hang Seng - Hong Kong",
+      "Media": "MM50 diaria",
+      "Cotizacion": 22006.640625,
+      "Valor media": 23167.9305078125,
+      "Distancia %": -5.0124886313,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "Hang Seng - Hong Kong",
+      "Media": "MM200 diaria",
+      "Cotizacion": 22006.640625,
+      "Valor media": 24674.4179394531,
+      "Distancia %": -10.811915892,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "Hang Seng - Hong Kong",
+      "Media": "MM50 semanal",
+      "Cotizacion": 22006.640625,
+      "Valor media": 24934.08796875,
+      "Distancia %": -11.7407436254,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "Hang Seng - Hong Kong",
+      "Media": "MM200 semanal",
+      "Cotizacion": 22006.640625,
+      "Valor media": 21505.01296875,
+      "Distancia %": 2.3326080155,
+      "Estado": "ALCISTA"
+    },
+    {
+      "Mercado": "S&P/ASX 200 - Australia",
+      "Media": "MM50 diaria",
+      "Cotizacion": 8788.2998046875,
+      "Valor media": 8892.4780078125,
+      "Distancia %": -1.1715317489,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "S&P/ASX 200 - Australia",
+      "Media": "MM200 diaria",
+      "Cotizacion": 8788.2998046875,
+      "Valor media": 8828.0850097656,
+      "Distancia %": -0.4506663114,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "S&P/ASX 200 - Australia",
+      "Media": "MM50 semanal",
+      "Cotizacion": 8788.2998046875,
+      "Valor media": 8831.8339648438,
+      "Distancia %": -0.4929232176,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "S&P/ASX 200 - Australia",
+      "Media": "MM200 semanal",
+      "Cotizacion": 8788.2998046875,
+      "Valor media": 8135.1305053711,
+      "Distancia %": 8.0289959563,
+      "Estado": "ALCISTA"
+    },
+    {
+      "Mercado": "S&P/TSX Composite - Canada",
+      "Media": "MM50 diaria",
+      "Cotizacion": 34779.30078125,
+      "Valor media": 35379.85234375,
+      "Distancia %": -1.6974394259,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "S&P/TSX Composite - Canada",
+      "Media": "MM200 diaria",
+      "Cotizacion": 34779.30078125,
+      "Valor media": 34915.2011230469,
+      "Distancia %": -0.3892297264,
+      "Estado": "BAJISTA"
+    },
+    {
+      "Mercado": "S&P/TSX Composite - Canada",
+      "Media": "MM50 semanal",
+      "Cotizacion": 34779.30078125,
+      "Valor media": 34577.3739453125,
+      "Distancia %": 0.583985459,
+      "Estado": "ALCISTA"
+    },
+    {
+      "Mercado": "S&P/TSX Composite - Canada",
+      "Media": "MM200 semanal",
+      "Cotizacion": 34779.30078125,
+      "Valor media": 26366.345,
+      "Distancia %": 31.907933319,
       "Estado": "ALCISTA"
     },
     {
       "Mercado": "Oro",
       "Media": "MM50 diaria",
-      "Cotizacion": 3669.1999511719,
-      "Valor media": 3893.3359960938,
-      "Distancia %": -5.7569150247,
+      "Cotizacion": 3677.8999023438,
+      "Valor media": 3893.5099951172,
+      "Distancia %": -5.5376791903,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Oro",
       "Media": "MM200 diaria",
-      "Cotizacion": 3669.1999511719,
-      "Valor media": 4311.4974963379,
-      "Distancia %": -14.8973192194,
+      "Cotizacion": 3677.8999023438,
+      "Valor media": 4311.5409960938,
+      "Distancia %": -14.6963949624,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Oro",
       "Media": "MM50 semanal",
-      "Cotizacion": 3669.1999511719,
-      "Valor media": 4408.8999902344,
-      "Distancia %": -16.7774283994,
+      "Cotizacion": 3677.8999023438,
+      "Valor media": 4409.0739892578,
+      "Distancia %": -16.5833934449,
       "Estado": "BAJISTA"
     },
     {
       "Mercado": "Oro",
       "Media": "MM200 semanal",
-      "Cotizacion": 3669.1999511719,
-      "Valor media": 3091.12699646,
-      "Distancia %": 18.7010418975,
+      "Cotizacion": 3677.8999023438,
+      "Valor media": 3091.1704962158,
+      "Distancia %": 18.9808167115,
       "Estado": "ALCISTA"
-    },
-    {
-      "Mercado": "VIX",
-      "Media": "MM50 diaria",
-      "Cotizacion": 17.7700004578,
-      "Valor media": 21.3505999565,
-      "Distancia %": -16.770486572,
-      "Estado": "ALCISTA"
-    },
-    {
-      "Mercado": "VIX",
-      "Media": "MM200 diaria",
-      "Cotizacion": 17.7700004578,
-      "Valor media": 18.8387500143,
-      "Distancia %": -5.6731447454,
-      "Estado": "ALCISTA"
-    },
-    {
-      "Mercado": "VIX",
-      "Media": "MM50 semanal",
-      "Cotizacion": 17.7700004578,
-      "Valor media": 19.1170000267,
-      "Distancia %": -7.046082372,
-      "Estado": "ALCISTA"
-    },
-    {
-      "Mercado": "VIX",
-      "Media": "MM200 semanal",
-      "Cotizacion": 17.7700004578,
-      "Valor media": 17.4283000231,
-      "Distancia %": 1.960606796,
-      "Estado": "BAJISTA"
     }
   ],
   "comparaciones": {
     "MM50 diaria": {
       "Semana anterior": {
         "Fecha": "2026-12-11",
-        "Cambio alcistas pp": 7.14,
-        "Cambio bajistas pp": -7.14,
-        "Cambio saldo neto": 14.29,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
-      },
-      "Mes anterior": {
-        "Fecha": "2026-11-18",
         "Cambio alcistas pp": 0.0,
         "Cambio bajistas pp": 0.0,
         "Cambio saldo neto": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
+      },
+      "Mes anterior": {
+        "Fecha": "2026-11-18",
+        "Cambio alcistas pp": -12.5,
+        "Cambio bajistas pp": 12.5,
+        "Cambio saldo neto": -25.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Sesion anterior": {
         "Fecha": "2026-12-17",
         "Cambio alcistas pp": 0.0,
         "Cambio bajistas pp": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       }
     },
     "MM200 diaria": {
       "Semana anterior": {
         "Fecha": "2026-12-11",
-        "Cambio alcistas pp": 7.14,
-        "Cambio bajistas pp": -7.14,
-        "Cambio saldo neto": 14.29,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": -6.25,
+        "Cambio bajistas pp": 6.25,
+        "Cambio saldo neto": -12.5,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Mes anterior": {
         "Fecha": "2026-11-18",
-        "Cambio alcistas pp": 0.0,
-        "Cambio bajistas pp": 0.0,
-        "Cambio saldo neto": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": -6.25,
+        "Cambio bajistas pp": 6.25,
+        "Cambio saldo neto": -12.5,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Sesion anterior": {
         "Fecha": "2026-12-17",
-        "Cambio alcistas pp": 7.14,
-        "Cambio bajistas pp": -7.14,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": 0.0,
+        "Cambio bajistas pp": 0.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       }
     },
     "Ambas diarias": {
       "Semana anterior": {
         "Fecha": "2026-12-11",
-        "Cambio alcistas pp": 7.14,
-        "Cambio bajistas pp": -7.14,
-        "Cambio saldo neto": 14.29,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": 0.0,
+        "Cambio bajistas pp": 6.25,
+        "Cambio saldo neto": -6.25,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
+      },
+      "Mes anterior": {
+        "Fecha": "2026-11-18",
+        "Cambio alcistas pp": -6.25,
+        "Cambio bajistas pp": 12.5,
+        "Cambio saldo neto": -18.75,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
+      },
+      "Sesion anterior": {
+        "Fecha": "2026-12-17",
+        "Cambio alcistas pp": 0.0,
+        "Cambio bajistas pp": 0.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
+      }
+    },
+    "MM50 semanal": {
+      "Semana anterior": {
+        "Fecha": "2026-12-11",
+        "Cambio alcistas pp": 12.5,
+        "Cambio bajistas pp": -12.5,
+        "Cambio saldo neto": 25.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Mes anterior": {
         "Fecha": "2026-11-18",
         "Cambio alcistas pp": 0.0,
         "Cambio bajistas pp": 0.0,
         "Cambio saldo neto": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Sesion anterior": {
         "Fecha": "2026-12-17",
-        "Cambio alcistas pp": 7.14,
-        "Cambio bajistas pp": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
-      }
-    },
-    "MM50 semanal": {
-      "Semana anterior": {
-        "Fecha": "2026-12-11",
-        "Cambio alcistas pp": 28.57,
-        "Cambio bajistas pp": -28.57,
-        "Cambio saldo neto": 57.14,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
-      },
-      "Mes anterior": {
-        "Fecha": "2026-11-18",
-        "Cambio alcistas pp": 14.29,
-        "Cambio bajistas pp": -14.29,
-        "Cambio saldo neto": 28.57,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
-      },
-      "Sesion anterior": {
-        "Fecha": "2026-12-17",
-        "Cambio alcistas pp": 28.57,
-        "Cambio bajistas pp": -28.57,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": 25.0,
+        "Cambio bajistas pp": -25.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       }
     },
     "MM200 semanal": {
@@ -842,73 +935,73 @@
         "Cambio alcistas pp": 0.0,
         "Cambio bajistas pp": 0.0,
         "Cambio saldo neto": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Mes anterior": {
         "Fecha": "2026-11-18",
         "Cambio alcistas pp": 0.0,
         "Cambio bajistas pp": 0.0,
         "Cambio saldo neto": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Sesion anterior": {
         "Fecha": "2026-12-17",
         "Cambio alcistas pp": 0.0,
         "Cambio bajistas pp": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       }
     },
     "Ambas semanales": {
       "Semana anterior": {
         "Fecha": "2026-12-11",
-        "Cambio alcistas pp": 21.43,
-        "Cambio bajistas pp": -7.14,
-        "Cambio saldo neto": 28.57,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": 12.5,
+        "Cambio bajistas pp": 0.0,
+        "Cambio saldo neto": 12.5,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Mes anterior": {
         "Fecha": "2026-11-18",
-        "Cambio alcistas pp": 7.14,
-        "Cambio bajistas pp": -7.14,
-        "Cambio saldo neto": 14.29,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": 0.0,
+        "Cambio bajistas pp": 0.0,
+        "Cambio saldo neto": 0.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Sesion anterior": {
         "Fecha": "2026-12-17",
-        "Cambio alcistas pp": 21.43,
-        "Cambio bajistas pp": -7.14,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": 25.0,
+        "Cambio bajistas pp": 0.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       }
     },
     "Las cuatro medias": {
       "Semana anterior": {
         "Fecha": "2026-12-11",
         "Cambio alcistas pp": 0.0,
-        "Cambio bajistas pp": -7.14,
-        "Cambio saldo neto": 7.14,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio bajistas pp": 0.0,
+        "Cambio saldo neto": 0.0,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Mes anterior": {
         "Fecha": "2026-11-18",
-        "Cambio alcistas pp": -7.14,
-        "Cambio bajistas pp": -7.14,
-        "Cambio saldo neto": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cambio alcistas pp": -6.25,
+        "Cambio bajistas pp": 0.0,
+        "Cambio saldo neto": -6.25,
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       },
       "Sesion anterior": {
         "Fecha": "2026-12-17",
         "Cambio alcistas pp": 0.0,
         "Cambio bajistas pp": 0.0,
-        "Cobertura actual": 92.85714285714286,
-        "Cobertura anterior": 92.85714285714286
+        "Cobertura actual": 93.75,
+        "Cobertura anterior": 93.75
       }
     }
   },
