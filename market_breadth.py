@@ -26,6 +26,9 @@ MERCADOS = {
     "Dow Jones": "^DJI",
     "Nasdaq 100": "^NDX",
     "S&P 500": "^GSPC",
+    "Hang Seng - Hong Kong": "^HSI",
+    "S&P/ASX 200 - Australia": "^AXJO",
+    "S&P/TSX Composite - Canada": "^GSPTSE",
     "Oro": "GC=F"
 }
 
@@ -508,10 +511,10 @@ if historicos:
         })
 
         # Permitir cobertura parcial.
-        # Minimo 11 de los 13 indicadores.
+        # Minimo 14 de los 16 indicadores.
 
         agregado = agregado.loc[
-            cobertura >= 11
+            cobertura >= 14
         ]
 
         agregado = agregado.loc[inicio:]
